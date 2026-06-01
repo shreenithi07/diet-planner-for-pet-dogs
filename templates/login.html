@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PawDiet Planner Login</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="paw paw1">🐾</div>
+<div class="paw paw2">🐾</div>
+<div class="paw paw3">🐾</div>
+<div class="paw paw4">🐾</div>
+<div class="paw paw5">🐾</div>
+<div class="paw paw6">🐾</div>
+
+<h1>🐾 PawDiet Planner 🐾</h1>
+
+<p class="description">
+PawDiet Planner helps dog owners generate a healthy daily diet plan 
+based on their dog's breed, weight, age, and activity level.
+The system analyzes energy requirements and recommends a balanced
+meal plan for better canine health.
+</p>
+
+<form action="/login" method="POST">
+
+<label>Username</label>
+<input type="text" name="username" required>
+
+<label>Password</label>
+<input type="password" name="password" required>
+
+
+<div style="text-align:center;">
+<button type="submit" class="login-btn">Login 🐾</button>
+</div>
+
+</form>
+
+<br>
+
+<div style="text-align:center;">
+<a href="/guest">
+<button class="guest-btn">Continue as Guest 🐾</button>
+</a>
+</div>
+<footer>
+    <p>
+        ⚠ Disclaimer: The PawDiet Planner provides estimated dietary suggestions 
+based on breed, weight, and activity level. These recommendations are for 
+educational purposes only and may not represent the exact nutritional needs 
+of every dog. Always consult a qualified veterinarian for proper dietary 
+guidance.
+    </p>
+</footer>
+</body>
+</html>

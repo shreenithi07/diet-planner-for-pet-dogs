@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>PawDiet Planner Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<script>
+
+document.querySelectorAll(".fill").forEach(function(bar){
+let value = bar.getAttribute("data-width");
+bar.style.width = value + "%";
+});
+
+</script>
+<body>
+<div class="paw paw1">🐾</div>
+<div class="paw paw2">🐾</div>
+<div class="paw paw3">🐾</div>
+<div class="paw paw4">🐾</div>
+<div class="paw paw5">🐾</div>
+<div class="paw paw6">🐾</div>
+
+<div class="result-box">
+
+<h1>🐾 PawDiet Planner Result 🐾</h1>
+
+<h2>🐶 Your Dog's Diet Plan is Ready!</h2>
+
+<p><b>Breed:</b> {{ breed }}</p>
+
+<p><b>Energy Level:</b> {{ energy }} ⚡ {{ dog_emoji }}</p>
+
+<p class="tip">{{ tip }}</p>
+
+<p class="warning">{{ warning }}</p>
+
+<p><b>Daily Food Requirement:</b> {{ total }} g</p>
+
+<p><b>Per Meal:</b> {{ per_meal }} g</p>
+
+<p class="calorie"><b>Calorie Level:</b> {{ calorie_status }}</p>
+
+<h3>🍽 Suggested Meal Plan</h3>
+
+<p>🍗 Breakfast: {{ breakfast }}</p>
+
+<p>🥩 Dinner: {{ dinner }}</p>
+
+<h3>📊 Nutrition Breakdown</h3>
+<div class="nutrition">
+
+<p class="nutri-label">Protein <span>{{ protein }}%</span></p>
+<div class="bar">
+<div class="fill protein" data-width="{{ protein }}"></div>
+</div>
+<p class="nutri-label">Carbohydrates <span>{{ carbs }}%</span></p>
+<div class="bar">
+<div class="fill carbs" data-width="{{ carbs }}"></div>
+</div>
+
+<p class="nutri-label">Fats <span>{{ fats }}%</span></p>
+<div class="bar">
+<div class="fill fats" data-width="{{ fats }}"></div>
+</div>
+
+</div>
+<p>Your dog will love this plan! 🐕</p>
+
+<a href="/planner">⬅ Plan for another dog</a>
+</div>
+</div>
+<footer>
+🐾 PawDiet Planner | Smart Nutrition for Dogs
+</footer>
+
+</body>
+</html>

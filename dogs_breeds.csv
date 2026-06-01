@@ -1,0 +1,31 @@
+breed,min_weight,max_weight,energy_level
+Labrador Retriever,25,36,high
+German Shepherd,22,40,high
+Golden Retriever,25,34,high
+Beagle,9,11,high
+Pug,6,8,low
+Bulldog,18,23,low
+Rottweiler,35,60,high
+Dachshund,7,15,moderate
+Siberian Husky,20,27,high
+Doberman,30,40,high
+Shih Tzu,4,7,low
+Pomeranian,1.5,3.5,moderate
+Boxer,25,32,high
+Chihuahua,1.5,3,low
+Great Dane,50,90,moderate
+Border Collie,14,20,high
+Cocker Spaniel,12,16,moderate
+Dalmatian,20,32,high
+Saint Bernard,54,82,low
+Maltese,3,4,low
+Australian Shepherd,18,29,high
+Boston Terrier,6,11,moderate
+Basset Hound,20,29,low
+Akita,32,59,high
+Samoyed,20,30,high
+Cane Corso,40,50,high
+English Setter,20,36,high
+Newfoundland,45,70,moderate
+Weimaraner,25,40,high
+Yorkshire Terrier,2,3.2,moderate

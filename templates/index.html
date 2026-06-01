@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PawDiet Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<script>
+
+function showLoader(){
+
+document.getElementById("loader").style.display="block";
+
+}
+
+</script>
+<body>
+<h3>Welcome {{ user }} 🐾</h3>
+<h1>🐾 PawDiet Planner 🐾</h1>
+
+
+<p class="subtitle">
+Smart Nutrition Planning for Your Dog
+</p>
+
+<div class="form-container">
+<div class="logout-container">
+<a href="/logout">
+<button class="logout-btn">Logout 🚪</button>
+</a>
+</div>
+
+<form action="/result" method="POST">
+
+<label>🐕 Dog Breed</label>
+<select name="breed" required>
+
+<option value="">Select Dog Breed</option>
+
+{% for breed in breeds %}
+<option value="{{ breed }}">{{ breed }}</option>
+{% endfor %}
+
+</select>
+
+<label>🎂 Age (years)</label>
+<input type="number" name="age" required>
+
+<label>⚖ Weight (kg)</label>
+<input type="number" name="weight" step="0.01" min="0.1" required>
+<span>kg</span>
+
+<label>⚡ Activity Level</label>
+<select name="activity">
+<option value="Low">Low</option>
+<option value="Medium">Medium</option>
+<option value="High">High</option>
+</select>
+
+<br><br>
+
+<button type="submit" onclick="showLoading()">Generate Plan 🐾</button>
+
+</form>
+<div id="loading" class="loading">
+🐾 Preparing your dog's diet plan...
+</div>
+</div>
+<div id="loader" style="display:none; margin-top:20px;">
+<p>🐾 Analyzing your dog's nutrition plan...</p>
+<div class="loading-paws">🐾 🐾 🐾</div>
+</div>
+<!-- floating paw decorations -->
+
+<div class="paw paw1">🐾</div>
+<div class="paw paw2">🐾</div>
+<div class="paw paw3">🐾</div>
+<div class="paw paw4">🐾</div>
+<div class="paw paw5">🐾</div>
+<script>
+
+function showLoading(){
+document.getElementById("loading").style.display="block";
+}
+
+</script>
+</body>
+</html>
